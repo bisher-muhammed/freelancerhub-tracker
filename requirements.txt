@@ -1,0 +1,5 @@
+requests
+mss
+pywin32
+psutil
+ttkbootstrap
